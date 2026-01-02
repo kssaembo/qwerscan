@@ -1,0 +1,5 @@
+{
+  "name": "QWER - 초간편 PC용 QR 코드 스캐너",
+  "description": "PC에서 별도의 설치 없이 브라우저 내에서 안전하게 QR 코드를 인식하는 도구입니다. 복사(Ctrl+V) 한 번으로 즉시 스캔하며, 보안을 위해 이미지를 서버로 전송하지 않습니다.",
+  "requestFramePermissions": []
+}

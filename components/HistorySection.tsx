@@ -25,6 +25,16 @@ export const HistorySection: React.FC<HistorySectionProps> = ({ history, onNavig
 
   return (
     <div className="pt-8 border-t border-slate-100">
+      <div className="bg-amber-50 border border-amber-100 rounded-xl p-3 mb-6 flex items-start gap-3">
+        <svg className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+        </svg>
+        <p className="text-xs text-amber-700 leading-relaxed">
+          <span className="font-bold">보안 안내:</span> 학교, PC방 등 공용 PC에서 사용 중이신가요? <br/>
+          자신의 정보 보호를 위해 사용 후에는 반드시 <span className="underline font-bold">전체 삭제</span> 버튼을 눌러주세요.
+        </p>
+      </div>
+
       <div className="flex items-center justify-between mb-6 px-1">
         <div className="flex items-center gap-2 relative">
           <h3 className="text-lg font-bold text-slate-800">최근 기록</h3>
